@@ -1,0 +1,13 @@
+{
+  "source_sha256": "e5dfc4a4b5c6661af70aa4d53680459808be9e8fc5c55630f1c1695b484f1832",
+  "host_xy_native_pixels": [
+    745.3294410986992,
+    752.6896029142371
+  ],
+  "candidate_xy_native_pixels": [
+    850.386816418086,
+    798.5000671507557
+  ],
+  "figure1_correlation": 0.9224258025895956,
+  "origin": "zero-based FITS array coordinates before any axis reversal"
+}

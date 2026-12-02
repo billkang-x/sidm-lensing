@@ -1,0 +1,38 @@
+{
+  "literature": {
+    "PJ011646": {
+      "pivot_pc": 1920,
+      "mass_msun": 3700000000.0,
+      "effective_slope": -0.9,
+      "mean_density_msun_per_pc2": 319.4842065104236
+    },
+    "SDSS J0946+1006": {
+      "pivot_pc": 630,
+      "mass_msun": 2200000000.0,
+      "effective_slope": -1.5,
+      "mean_density_msun_per_pc2": 1764.37830588143
+    },
+    "JVAS B1938+666 V": {
+      "pivot_pc": 90,
+      "mass_msun": 1182000.0,
+      "effective_slope": -1.33,
+      "mean_density_msun_per_pc2": 46.44966487274576
+    }
+  },
+  "B1938_endpoints": {
+    "0": {
+      "mass_msun": 1133582.1685571289,
+      "window_slope_uniform_log_radius": -1.521427587236666,
+      "window_slope_uniform_radius": -1.5226074695398126
+    },
+    "1": {
+      "mass_msun": 1133185.684725691,
+      "window_slope_uniform_log_radius": -1.5191075107652194,
+      "window_slope_uniform_radius": -1.520329070872908
+    }
+  },
+  "eta1_minus_eta0": {
+    "relative_mass_percent": -0.03497618809075176,
+    "window_slope_difference": 0.0023200764714466082
+  }
+}

@@ -1,0 +1,1932 @@
+{
+  "frequencies_GHz": [
+    336.5167628007,
+    338.4044265325,
+    348.5087993045,
+    350.46677465090005
+  ],
+  "pixel_samples": 2187,
+  "near_samples": 70,
+  "rows": [
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 185.25197997314447,
+      "nearby_mse": 193.75450731357907
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 185.68901240526253,
+      "nearby_mse": 222.07253849997636
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 185.17020093882425,
+      "nearby_mse": 211.70178164925176
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 189.2171025150068,
+      "nearby_mse": 164.99185111485178
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 189.31198550762156,
+      "nearby_mse": 216.35850839670795
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 189.83452806709042,
+      "nearby_mse": 211.1523284146264
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 183.20278227277916,
+      "nearby_mse": 190.65509128144518
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 183.2022791371429,
+      "nearby_mse": 203.6176237226809
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 182.93489008413414,
+      "nearby_mse": 189.06255979794668
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 190.03374509979668,
+      "nearby_mse": 209.85771796406803
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 190.2782760641091,
+      "nearby_mse": 218.8814423892596
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 189.87317282230651,
+      "nearby_mse": 221.44638865800695
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 176.48161318625623,
+      "nearby_mse": 162.60216161197113
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 175.55239768663782,
+      "nearby_mse": 186.99053076316824
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 175.19538921667737,
+      "nearby_mse": 168.95294937836044
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 180.64064598353318,
+      "nearby_mse": 180.04407945678167
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 181.36097332845435,
+      "nearby_mse": 220.08832852258374
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 180.83567104578236,
+      "nearby_mse": 206.84484240818549
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 184.27483620316318,
+      "nearby_mse": 169.10314091935723
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 184.60847322084112,
+      "nearby_mse": 212.46986392053313
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 185.00845071877495,
+      "nearby_mse": 208.87475069277062
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 174.14984406749898,
+      "nearby_mse": 165.12576797755207
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 175.7725306082397,
+      "nearby_mse": 185.72591203419037
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 174.45183930117477,
+      "nearby_mse": 169.72927024452642
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 183.93018189853598,
+      "nearby_mse": 181.29369538667487
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 185.83816428095457,
+      "nearby_mse": 205.90651216264285
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 185.0837645752444,
+      "nearby_mse": 205.25962601418823
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 172.23660475651124,
+      "nearby_mse": 144.17161042501468
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 171.5392073085786,
+      "nearby_mse": 174.3815842876969
+    },
+    {
+      "fold": 0,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 171.6335211537599,
+      "nearby_mse": 156.91217376121207
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 186.6346276269274,
+      "nearby_mse": 190.01645431540868
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 186.95000760550178,
+      "nearby_mse": 215.86046343900304
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 186.2872393296906,
+      "nearby_mse": 204.10976892513105
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 191.37898486469678,
+      "nearby_mse": 161.03911723998368
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 191.86605872888762,
+      "nearby_mse": 213.3205554412452
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 192.23330397839712,
+      "nearby_mse": 204.26231016939465
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 183.9679851665348,
+      "nearby_mse": 185.41428759259676
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 183.29826054449427,
+      "nearby_mse": 191.6982258232689
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 183.36223782640448,
+      "nearby_mse": 178.97008224098028
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 190.7312902201095,
+      "nearby_mse": 213.4377162741599
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 191.15481310774126,
+      "nearby_mse": 227.08405716612697
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 190.54803890249482,
+      "nearby_mse": 226.83498584301086
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 179.26999611851787,
+      "nearby_mse": 162.64898842662168
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 176.8858457196945,
+      "nearby_mse": 179.6158807413682
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 177.11867855588585,
+      "nearby_mse": 162.50370861645786
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 181.32230944286874,
+      "nearby_mse": 165.00879712164183
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 181.84568909662272,
+      "nearby_mse": 209.20844258199804
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 181.47006211346616,
+      "nearby_mse": 191.54388724715466
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 184.85343743897334,
+      "nearby_mse": 159.07382187897477
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 186.21393130178873,
+      "nearby_mse": 217.98782977508756
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 185.8386593519378,
+      "nearby_mse": 205.81208699571923
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 175.10019525280407,
+      "nearby_mse": 151.19068355806397
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 175.56321819287587,
+      "nearby_mse": 169.49477426419128
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 174.82941633924872,
+      "nearby_mse": 154.63216135191897
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 184.30209315828023,
+      "nearby_mse": 178.56288024133352
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 185.39664104973613,
+      "nearby_mse": 210.576051860098
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 185.00186878946138,
+      "nearby_mse": 204.33814593266086
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 174.5894066128985,
+      "nearby_mse": 136.4816151976604
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 172.8034255003783,
+      "nearby_mse": 161.18919639092994
+    },
+    {
+      "fold": 0,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 173.172100535488,
+      "nearby_mse": 145.2291253905251
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 180.52737047866756,
+      "nearby_mse": 203.5190945256362
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 181.32174822047025,
+      "nearby_mse": 234.33266311370895
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 180.92133452950773,
+      "nearby_mse": 224.23174885363386
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 182.89594529618276,
+      "nearby_mse": 165.0195986072866
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 183.99842124555687,
+      "nearby_mse": 228.18505165837314
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 184.12976635690023,
+      "nearby_mse": 219.6658960566799
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 177.1709666002039,
+      "nearby_mse": 193.17878132127007
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 177.816317432456,
+      "nearby_mse": 209.36551929062026
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 177.2893795852164,
+      "nearby_mse": 191.34227979701802
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 185.39646470564304,
+      "nearby_mse": 230.50775603546037
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 185.46399199014547,
+      "nearby_mse": 239.31789174268312
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 185.39665367434424,
+      "nearby_mse": 243.8333889454925
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 172.81514641302246,
+      "nearby_mse": 185.96448024874212
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 172.5682987836256,
+      "nearby_mse": 199.28876242122786
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 171.9607623225116,
+      "nearby_mse": 181.42561148844547
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 175.26466790518037,
+      "nearby_mse": 195.4709016925828
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 176.24385886199792,
+      "nearby_mse": 234.31899011774985
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 175.80021931406742,
+      "nearby_mse": 219.92612000034674
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 178.08278971908874,
+      "nearby_mse": 179.02829728777564
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 178.69081054178858,
+      "nearby_mse": 219.94923201273343
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 178.81326850358164,
+      "nearby_mse": 216.86987462180772
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 169.6858653066579,
+      "nearby_mse": 181.791750915913
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 171.70865788258976,
+      "nearby_mse": 193.87298358409808
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 170.49713795015091,
+      "nearby_mse": 179.95994190638933
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 179.23334373016738,
+      "nearby_mse": 207.33005051413284
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 180.83620691275559,
+      "nearby_mse": 235.0106644326605
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 180.6526553804657,
+      "nearby_mse": 234.81793019273303
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 167.011423998653,
+      "nearby_mse": 163.97757757262522
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 167.67812915334508,
+      "nearby_mse": 189.33190713001915
+    },
+    {
+      "fold": 1,
+      "macro": "fiducial",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 167.22519912743653,
+      "nearby_mse": 171.4155839547622
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 182.26257433928228,
+      "nearby_mse": 198.82177482801188
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 182.76266732098256,
+      "nearby_mse": 225.33808735794483
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 182.3023448240695,
+      "nearby_mse": 214.00151197626317
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 185.45828173927444,
+      "nearby_mse": 163.32549041462138
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 186.88858931922442,
+      "nearby_mse": 225.05595964985696
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 186.8652341940611,
+      "nearby_mse": 212.2085478360753
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 177.89363783550112,
+      "nearby_mse": 187.74752904446245
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 177.68381342577766,
+      "nearby_mse": 196.4643537413772
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 177.4596956294025,
+      "nearby_mse": 180.52252055418273
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 186.74749895885984,
+      "nearby_mse": 231.85203014427717
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 187.18764110669454,
+      "nearby_mse": 243.98715093165504
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 186.8145692086431,
+      "nearby_mse": 245.55272626899225
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 175.54782897310434,
+      "nearby_mse": 184.53305901207676
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 173.8246632595513,
+      "nearby_mse": 189.9078824472399
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 25,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 173.89887864509134,
+      "nearby_mse": 173.47415290857938
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 176.22506996692204,
+      "nearby_mse": 183.97064072658728
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 176.71858776947116,
+      "nearby_mse": 223.07848853138364
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.0,
+        0.0
+      ],
+      "heldout_mse": 176.55909958181226,
+      "nearby_mse": 205.3817985739626
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 179.17632941225978,
+      "nearby_mse": 173.29717544736855
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 180.93604096440288,
+      "nearby_mse": 224.67915637425517
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.47284999999999955,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        0.1,
+        0.0
+      ],
+      "heldout_mse": 180.31280962494188,
+      "nearby_mse": 212.1747711954637
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 170.50203029130438,
+      "nearby_mse": 168.2924969567347
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 171.1194303383777,
+      "nearby_mse": 177.599241635448
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.6728499999999995,
+        0.2939300000000005
+      ],
+      "centre_offset": [
+        -0.1,
+        0.0
+      ],
+      "heldout_mse": 170.5814377431071,
+      "nearby_mse": 165.81013049533283
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 180.14133732727618,
+      "nearby_mse": 203.5525959252929
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 180.27721701667866,
+      "nearby_mse": 235.58642954261907
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.39393000000000056
+      ],
+      "centre_offset": [
+        0.0,
+        0.1
+      ],
+      "heldout_mse": 180.72944358988977,
+      "nearby_mse": 229.63524757692997
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "smooth",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 169.63009325498305,
+      "nearby_mse": 159.85872929339192
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "NFW",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 169.35291851218258,
+      "nearby_mse": 179.89520824757423
+    },
+    {
+      "fold": 1,
+      "macro": "alternate",
+      "grid": 39,
+      "profile": "Plummer",
+      "macro_fit": [
+        -0.5728499999999995,
+        0.19393000000000052
+      ],
+      "centre_offset": [
+        0.0,
+        -0.1
+      ],
+      "heldout_mse": 169.2562385263835,
+      "nearby_mse": 163.53108198774302
+    }
+  ]
+}

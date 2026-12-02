@@ -1,0 +1,101 @@
+{
+  "J0946_released_searches": {
+    "base": {
+      "delta_log_evidence": 58.62005147000309,
+      "delta_max_loglikelihood": 64.0596947899976,
+      "grid_max_minus_median": 48.14999999999418,
+      "grid_best_lower_yx_arcsec": [
+        -1.44,
+        -1.44
+      ]
+    },
+    "bpl": {
+      "delta_log_evidence": 64.07278167999993,
+      "delta_max_loglikelihood": 73.9751364900003,
+      "grid_max_minus_median": 66.63999999999942,
+      "grid_best_lower_yx_arcsec": [
+        -2.4,
+        -2.4
+      ]
+    },
+    "clumps": {
+      "delta_log_evidence": 26.23158198999954,
+      "delta_max_loglikelihood": 36.949347579999994,
+      "grid_max_minus_median": 35.35999999999967,
+      "grid_best_lower_yx_arcsec": [
+        -0.48,
+        1.44
+      ]
+    },
+    "decomp": {
+      "delta_log_evidence": 25.529456150000442,
+      "delta_max_loglikelihood": 30.48953966999943,
+      "grid_max_minus_median": 28.170000000000073,
+      "grid_best_lower_yx_arcsec": [
+        -0.48,
+        1.44
+      ]
+    }
+  },
+  "NFW_equivalent": {
+    "PJ": {
+      "c200": 29.36669229749515,
+      "c_boundary_extent": 18.607958487205394,
+      "c_boundary_max": 47.482466156453036,
+      "M200_solar": 27160470117.075413
+    },
+    "J0946": {
+      "c200": 536.4129572588387,
+      "c_boundary_extent": 148.0453188174576,
+      "c_boundary_max": 13405.488393613547,
+      "M200_solar": 6881058971.9050665
+    },
+    "B1938": {
+      "c200": 115.74367545863741,
+      "c_boundary_extent": 92.09582958357531,
+      "c_boundary_max": 148.9374565666409,
+      "M200_solar": 4088640.1453792695
+    }
+  },
+  "PJ_percent_Plummer_minus_NFW": {
+    "heldout_mse": [
+      -0.2794,
+      -0.2896,
+      -0.3545,
+      -0.2066,
+      -0.2208,
+      -0.2517,
+      -0.2519,
+      -0.0902
+    ],
+    "heldout_mse_shifted_range": [
+      -0.7513638806330158,
+      0.27602191064011183
+    ],
+    "heldout_mse_shifted_favour_Plummer": 21,
+    "heldout_mse_smooth_control_range": [
+      0.1689825637313236,
+      0.5586927294138455
+    ],
+    "nearby_mse": [
+      -4.67,
+      -6.0174,
+      -5.4437,
+      -8.4435,
+      -4.3105,
+      -6.1424,
+      -5.0309,
+      -7.9329
+    ],
+    "nearby_mse_shifted_range": [
+      -10.017921673233332,
+      1.8868197316665558
+    ],
+    "nearby_mse_shifted_favour_Plummer": 29,
+    "nearby_mse_smooth_control_range": [
+      13.336724588074178,
+      26.78623578340065
+    ]
+  },
+  "PJ_macro_centre": "fixed at registered HST light centroid"
+}
