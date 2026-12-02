@@ -5,6 +5,7 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from matplotlib.ticker import MultipleLocator
 from profile_test import PROFILES
 HERE=Path(__file__).resolve().parent
 OUT=HERE.parent/'manuscript/figures'
@@ -13,12 +14,11 @@ def read(name):return json.loads((HERE/name).read_text())
 systems=read('results.json')['systems']; contours=read('data/contours.json')['systems']
 end=read('b1938_endpoints.json')['B1938_endpoints']
 plt.rcParams.update({'font.size':9,'axes.spines.top':False,'axes.spines.right':False,'pdf.fonttype':42})
-fig,axs=plt.subplots(1,3,figsize=(7.05,2.45),layout='constrained',sharex=True)
+fig,axs=plt.subplots(1,3,figsize=(7.05,2.45),layout='constrained')
 titles=['PJ011646','SDSS J0946+1006','JVAS B1938+666 V']
 for ax,(k,r),title,c in zip(axs,systems.items(),titles,COL):
     ax.set_title(title,fontsize=10)
     ax.set_xlabel(r'Finite-window slope $\Gamma_{\rm 2D}$')
-    ax.set_xlim(-1.88,-.64)
     unit=1e6 if k=='B1938' else 1e9
     ax.set_ylabel(r'$M_{\rm 2D}$  ($10^{%d}\,M_\odot$)'%np.log10(unit))
     if k in contours:
@@ -32,6 +32,13 @@ for ax,(k,r),title,c in zip(axs,systems.items(),titles,COL):
             ax.plot(v['window_slope_uniform_log_radius'],v['mass_msun']/unit,'x',color='black',ms=5)
         ax.plot([],[],'kx',label='Shell models');ax.legend(fontsize=7,loc='upper left',frameon=False)
         ax.set_ylim(1.10,1.27)
+
+# Include the full contours and horizontal error bars when centring each panel.
+half_span = 0.65 * max(ax.dataLim.width for ax in axs)
+for ax in axs:
+    centre = ax.dataLim.intervalx.mean()
+    ax.set_xlim(centre - half_span, centre + half_span)
+    ax.xaxis.set_major_locator(MultipleLocator(0.2))
 fig.savefig(OUT/'apertures.pdf');plt.close(fig)
 fig,axs=plt.subplots(1,3,figsize=(7.05,2.72),sharex=True,sharey=True)
 fig.subplots_adjust(bottom=.32,top=.89,left=.09,right=.985,wspace=.14)
